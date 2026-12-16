@@ -52,5 +52,10 @@
   "devDependencies": {
     "@capacitor/cli": "2.2.0"
   },
-  "description": "An Ionic project"
+  "description": "An Ionic project",
+  "overrides": {
+    "websocket-driver": "^0.8.3",
+    "cross-spawn@^6": "^6.0.10",
+    "cross-spawn@^7": "^7.1.2"
+  }
 }
